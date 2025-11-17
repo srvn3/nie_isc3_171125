@@ -9,3 +9,4 @@ learn git commands via vsc
 -clone
 -add
 -commit
+we learnt commands 
